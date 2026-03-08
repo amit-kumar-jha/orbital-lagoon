@@ -1,0 +1,129 @@
+.flashcards-page {
+    padding-top: var(--space-xl);
+}
+
+.flashcards-title {
+    font-size: var(--font-2xl);
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.flashcards-subtitle {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-lg);
+}
+
+/* Module Picker */
+.flashcard-module-picker {
+    display: flex;
+    gap: var(--space-sm);
+    overflow-x: auto;
+    padding-bottom: var(--space-sm);
+    margin-bottom: var(--space-lg);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.flashcard-module-picker::-webkit-scrollbar {
+    display: none;
+}
+
+.flashcard-module-btn {
+    white-space: nowrap;
+    padding: 8px 14px;
+    border-radius: var(--radius-full);
+    font-size: var(--font-xs);
+    font-weight: 600;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-secondary);
+    transition: all var(--transition-base);
+    flex-shrink: 0;
+}
+
+.flashcard-module-btn:hover {
+    border-color: var(--module-color);
+    color: var(--text-primary);
+}
+
+.flashcard-module-btn.active {
+    background: var(--module-color);
+    border-color: var(--module-color);
+    color: white;
+}
+
+/* Card Area */
+.flashcard-area {
+    animation: fadeInUp 0.4s ease;
+}
+
+.flashcard-counter {
+    text-align: center;
+    font-size: var(--font-sm);
+    color: var(--text-muted);
+    margin-bottom: var(--space-md);
+    font-weight: 600;
+}
+
+.flashcard-deck {
+    margin-bottom: var(--space-lg);
+    animation: slideInRight 0.3s ease;
+}
+
+.flashcard-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.flashcard-dots {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.flashcard-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--bg-secondary);
+    transition: all var(--transition-base);
+}
+
+.flashcard-dot.active {
+    background: var(--accent-cyan);
+    transform: scale(1.4);
+}
+
+.flashcard-dot.seen {
+    background: var(--accent-cyan);
+    opacity: 0.4;
+}
+
+.flashcards-reviewed {
+    text-align: center;
+    font-size: var(--font-xs);
+    color: var(--text-muted);
+}
+
+/* Empty State */
+.flashcard-empty {
+    text-align: center;
+    padding: var(--space-2xl) var(--space-lg);
+}
+
+.flashcard-empty-icon {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: var(--space-md);
+    opacity: 0.3;
+}
+
+.flashcard-empty p {
+    color: var(--text-secondary);
+    font-size: var(--font-sm);
+}

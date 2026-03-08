@@ -1,0 +1,129 @@
+.home-page {
+    padding-top: var(--space-xl);
+}
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-lg);
+}
+
+.home-greeting {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    margin-bottom: 2px;
+}
+
+.home-title {
+    font-size: var(--font-xl);
+    font-weight: 800;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.home-streak-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 14px;
+    background: rgba(240, 136, 62, 0.1);
+    border: 1px solid rgba(240, 136, 62, 0.3);
+    border-radius: var(--radius-full);
+}
+
+.streak-fire {
+    font-size: 1.2rem;
+}
+
+.streak-count {
+    font-size: var(--font-base);
+    font-weight: 800;
+    color: var(--accent-orange);
+}
+
+.home-xp-section {
+    margin-bottom: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+}
+
+.home-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.home-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md) var(--space-sm);
+    text-align: center;
+}
+
+.home-stat:hover {
+    transform: none;
+}
+
+.home-stat-emoji {
+    font-size: 1.5rem;
+}
+
+.home-stat-value {
+    font-size: var(--font-base);
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.home-stat-label {
+    font-size: var(--font-xs);
+    color: var(--text-muted);
+}
+
+.home-continue {
+    margin-bottom: var(--space-lg);
+    padding: 16px;
+    font-size: var(--font-base);
+    text-decoration: none;
+}
+
+.home-actions {
+    margin-bottom: var(--space-lg);
+}
+
+.home-action-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+}
+
+.home-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-lg) var(--space-md);
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: var(--font-sm);
+}
+
+.home-tip {
+    padding: var(--space-md) var(--space-lg);
+}
+
+.home-tip h3 {
+    font-size: var(--font-base);
+    margin-bottom: var(--space-sm);
+}
+
+.home-tip p {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+}

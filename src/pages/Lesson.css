@@ -1,0 +1,143 @@
+.lesson-page {
+    padding-top: var(--space-lg);
+}
+
+.lesson-header {
+    margin-bottom: var(--space-lg);
+}
+
+.lesson-module-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 12px;
+    border: 1px solid;
+    border-radius: var(--radius-full);
+    font-size: var(--font-xs);
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+}
+
+.lesson-title {
+    font-size: var(--font-xl);
+    font-weight: 800;
+    margin-bottom: var(--space-md);
+}
+
+.lesson-progress-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.lesson-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--bg-secondary);
+    transition: all var(--transition-base);
+}
+
+.lesson-dot.active {
+    width: 24px;
+    border-radius: var(--radius-full);
+    background: var(--dot-color);
+}
+
+.lesson-dot.completed {
+    background: var(--dot-color);
+    opacity: 0.5;
+}
+
+/* Content */
+.lesson-content {
+    margin-bottom: var(--space-lg);
+}
+
+.lesson-content:hover {
+    transform: none;
+}
+
+.lesson-body {
+    font-size: var(--font-base);
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+/* Key Points */
+.lesson-keypoints {
+    margin-bottom: var(--space-lg);
+}
+
+.keypoint-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.keypoint-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    font-size: var(--font-sm);
+    line-height: 1.6;
+    color: var(--text-primary);
+    animation: fadeInUp 0.4s ease both;
+}
+
+.keypoint-bullet {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+/* Tip */
+.lesson-tip {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: rgba(227, 179, 65, 0.08);
+    border: 1px solid rgba(227, 179, 65, 0.2);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.lesson-tip-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.lesson-tip strong {
+    display: block;
+    font-size: var(--font-sm);
+    color: var(--accent-yellow);
+    margin-bottom: 4px;
+}
+
+.lesson-tip p {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Actions */
+.lesson-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.lesson-actions .btn {
+    text-decoration: none;
+}
+
+.lesson-completed-badge {
+    text-align: center;
+    padding: 14px;
+    background: rgba(63, 185, 80, 0.1);
+    border: 1px solid rgba(63, 185, 80, 0.3);
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    color: var(--accent-green);
+}

@@ -1,0 +1,24 @@
+.learn-page {
+    padding-top: var(--space-xl);
+}
+
+.learn-header {
+    margin-bottom: var(--space-lg);
+}
+
+.learn-title {
+    font-size: var(--font-2xl);
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.learn-subtitle {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+}
+
+.module-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}

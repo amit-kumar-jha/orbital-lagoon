@@ -1,0 +1,122 @@
+.module-detail-page {
+    padding-top: var(--space-lg);
+}
+
+.back-btn {
+    font-size: var(--font-sm);
+    color: var(--accent-blue);
+    font-weight: 600;
+    padding: var(--space-sm) 0;
+    margin-bottom: var(--space-md);
+}
+
+.module-detail-header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.module-detail-emoji {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.module-detail-title {
+    font-size: var(--font-xl);
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.module-detail-desc {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-md);
+}
+
+.module-detail-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 240px;
+    margin: 0 auto;
+}
+
+/* Lesson List */
+.lesson-list {
+    margin-bottom: var(--space-lg);
+}
+
+.lesson-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: 14px var(--space-md);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-sm);
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: all var(--transition-base);
+    animation: fadeInUp 0.4s ease both;
+}
+
+.lesson-item:hover {
+    background: var(--bg-card-hover);
+    transform: translateX(4px);
+}
+
+.lesson-item:active {
+    transform: scale(0.98);
+}
+
+.lesson-num {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    font-weight: 700;
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    flex-shrink: 0;
+}
+
+.lesson-item.completed .lesson-num {
+    color: white;
+}
+
+.lesson-item-title {
+    flex: 1;
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
+
+.lesson-check {
+    font-size: 0.9rem;
+}
+
+/* Actions */
+.module-detail-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.module-detail-actions .btn {
+    text-decoration: none;
+}
+
+.module-complete-banner {
+    text-align: center;
+    padding: var(--space-md);
+    background: rgba(63, 185, 80, 0.1);
+    border: 1px solid rgba(63, 185, 80, 0.3);
+    border-radius: var(--radius-lg);
+    font-weight: 700;
+    font-size: var(--font-base);
+    color: var(--accent-green);
+}
